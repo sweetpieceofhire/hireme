@@ -23,6 +23,27 @@
 <noscript><div><img src="https://mc.yandex.ru/watch/114961080" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
 
+<!-- Portfolio Analytics -->
+<script>
+(function () {
+    const endpoint = "https://script.google.com/macros/s/AKfycbxdR3a20RGGix2fWaKNXC-1esWHOFHtYVGu5aUoS44gLN16olXVzRW2dWB5Os8CIQY/exec";
+
+    fetch(endpoint, {
+        method: "POST",
+        mode: "no-cors",
+        credentials: "omit",
+        keepalive: true,
+        body: new URLSearchParams({
+            site: "NEW",
+            event: "page_view"
+        })
+    }).catch(function (error) {
+        console.warn("Portfolio Analytics:", error);
+    });
+})();
+</script>
+<!-- /Portfolio Analytics -->
+
 <a class="skip" href="#main"><edit-text data-edit-id="page.001">К содержимому</edit-text></a>
 <header class="header wrap"><a class="wordmark" href="#" aria-label="На главную"><edit-text class="desktop-copy" data-edit-id="page.002">КАТЕРИНА</edit-text><edit-text data-edit-id="page.mobile.name" class="mobile-copy">КАТЯ</edit-text><span>®</span></a><p class="header-note"><edit-text class="desktop-copy" data-edit-id="page.003">вы попросили немного рассказать о себе</edit-text><edit-text data-edit-id="page.mobile.intro" class="mobile-copy">давайте знакомиться быстрее, нам еще работать вместе</edit-text></p><a class="status" href="#finish"><i></i><edit-text data-edit-id="page.006"> Открыта к предложениям</edit-text></a></header>
 <main id="main">
